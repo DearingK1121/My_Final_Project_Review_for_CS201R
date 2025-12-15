@@ -1,3 +1,9 @@
+/*
+Name: Koda R Dearing
+Date: 12-15-25
+Description: Main class to create Student and Grades objects
+*/
+
 import java.util.Scanner;
 
 public class Age {

@@ -1,3 +1,9 @@
+/*
+Name: Koda R Dearing
+Date: 12-15-25
+Description: Main class to create Student and Grades objects
+*/
+
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
